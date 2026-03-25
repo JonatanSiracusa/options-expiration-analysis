@@ -57,7 +57,7 @@ This makes the dataset an exceptionally rich testing ground for options behavior
 
 ## Results & outputs
 
-- 📊 **Interactive charts** (Plotly):
+- 📊 **Interactive Bloomberg-style charts** (Plotly):
   - Price evolution for each expiration cycle overlaid (`t-50` to `t0`)
   - Conditional probability distributions at each point in the cycle
   - Volume behavior across the expiration calendar
